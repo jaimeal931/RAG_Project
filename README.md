@@ -50,11 +50,15 @@ The notebook also compares answers at different temperature settings.
 - Only five questions were tested, which is enough to show the behaviour but not to measure accuracy.
 - This is a learning prototype and is not suitable for clinical use.
 
-## How to run
+## Reading the notebook
 
-1. Open `RAG_Project_Notebook.ipynb` in Google Colab with a GPU runtime.
-2. Provide your own copy of the reference PDF and update `manual_pdf_path`. The manual is licensed material and is not included in this repository.
-3. Run the cells in order. The first run downloads the Mistral model from Hugging Face.
+The notebook is saved with its outputs, so you can follow the full comparison between the base model, prompt engineering and RAG without running anything. Open `RAG_Project_Notebook.ipynb` directly on GitHub.
+
+The reference manual is licensed material and is not included in this repository. For the same reason, the outputs of the cells that print raw pages and retrieved passages from the manual have been cleared. The model's answers and the evaluation results are all visible.
+
+## Adapting it to your own documents
+
+The pipeline is not specific to medicine. To try it on another document, set `manual_pdf_path` to any PDF and run the notebook in Google Colab with a GPU runtime. The first run downloads the Mistral model from Hugging Face.
 
 ## Tech stack
 
